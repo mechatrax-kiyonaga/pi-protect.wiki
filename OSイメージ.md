@@ -11,6 +11,9 @@ OS には Raspberry Pi OS (Raspbian) を採用し、Pi-protect の動作に必�
 
 * 標準で WiFi を無効化しています  
 
+* 簡易 UPS 基板を使用するために sleepi3-monitor の設定を変更しています  
+主電源が失われた際、安全にシャットダウンが行われます。詳細は[UPS設定](../wiki/ソフトウェア#1-UPS設定)を参照してください。  
+
 ## ダウンロード
 OS のイメージファイルは次のリンク先からダウンロードできます。  
 https://mechatrax.com/data/pi-protect/
