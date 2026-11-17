@@ -30,7 +30,7 @@ Pi-protect のハードウェアに関する情報です。
 | 電源管理モジュール slee-Pi3 | MTSLP3N00X01 ||
 | 4G通信モジュール 4GPi | MT4GP100MC01 ||
 | slee-Pi3専用簡易UPS基板（バックアップキャパシタ） | Pi-protect 専用品 ||
-| ラズベリーパイ | Raspberry Pi 4 Model B | 屋外使用時、無線LAN 5GHz帯を使用しないこと |
+| ラズベリーパイ | Raspberry Pi 4 Model B | 標準品は RAM 2GB 版を搭載<br>屋外使用時、無線LAN 5GHz帯を使用しないこと |
 | SDカード | 稼働環境構築済（Raspberry Pi OS） ||
 
 ![内部レイアウト図](../raw/main/image/piprotect-inside.png)
